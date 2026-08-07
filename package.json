@@ -1,8 +1,15 @@
 {
-  "name": "festival-desafio-latam-2026",
-  "private": true,
+  "name": "@fttorres/hito-2",
   "version": "1.0.0",
+  "description": "Festival Desafío Latam 2026 - Aplicación web de parrilla de artistas y reserva de entradas",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fttorres/Hito-2.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
