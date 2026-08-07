@@ -1,0 +1,83 @@
+[
+  {
+    "id": "1",
+    "name": "Los Vásquez",
+    "day": "JUEVES",
+    "time": "19:00",
+    "status": "PROGRAMADO",
+    "isFeatured": false,
+    "imageUrl": "/images/artistas/los-vasquez.png"
+  },
+  {
+    "id": "2",
+    "name": "Juan Pablo López",
+    "day": "JUEVES",
+    "time": "20:30",
+    "status": "PROGRAMADO",
+    "isFeatured": false,
+    "imageUrl": "/images/artistas/juan-pablo-lopez.png"
+  },
+  {
+    "id": "3",
+    "name": "Myriam Hernández",
+    "day": "JUEVES",
+    "time": "22:00",
+    "status": "PROGRAMADO",
+    "isFeatured": true,
+    "imageUrl": "/images/artistas/myriam-hernandez.jpg"
+  },
+  {
+    "id": "4",
+    "name": "Los Bunkers",
+    "day": "VIERNES",
+    "time": "19:00",
+    "status": "PROGRAMADO",
+    "isFeatured": false,
+    "imageUrl": "/images/artistas/los-bunkers.png"
+  },
+  {
+    "id": "5",
+    "name": "Edo Caroe",
+    "day": "VIERNES",
+    "time": "20:30",
+    "status": "PROGRAMADO",
+    "isFeatured": false,
+    "imageUrl": "/images/artistas/edo-caroe.jpg"
+  },
+  {
+    "id": "6",
+    "name": "Los Tres",
+    "day": "VIERNES",
+    "time": "22:00",
+    "status": "PROGRAMADO",
+    "isFeatured": false,
+    "imageUrl": "/images/artistas/los-tres.png"
+  },
+  {
+    "id": "7",
+    "name": "Santaferia",
+    "day": "SABADO",
+    "time": "18:00",
+    "status": "PROGRAMADO",
+    "isFeatured": false,
+    "imageUrl": "/images/artistas/santaferia.png"
+  },
+  {
+    "id": "8",
+    "name": "Pedro Ruminot",
+    "day": "SABADO",
+    "time": "20:00",
+    "status": "PROGRAMADO",
+    "isFeatured": false,
+    "imageUrl": "/images/artistas/pedro-ruminot.jpg"
+  },
+  {
+    "id": "9",
+    "name": "Villa Cariño - La Combo Tortuga",
+    "day": "SABADO",
+    "time": "22:00",
+    "status": "PROGRAMADO",
+    "isFeatured": false,
+    "imageUrl": "/images/artistas/villa-carino-la-combo-tortuga.png"
+  }
+]
